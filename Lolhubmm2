@@ -37,7 +37,7 @@ local Window = WindUI:CreateWindow({
 local Tabs = {
     AutoFarmTab = Window:Tab({ Title = "AutoFarm", Icon = "coins" }),
     AntiAFKTab = Window:Tab({ Title = "Anti-AFK", Icon = "moon" }),
-    EspTab = Window:Tab({ Title = "Esp Role", Icon = "shield" }),
+    EspTab = Window:Tab({ Title = "Esp Role", Icon = "eyes" }),
 }
 
 -- AutoFarm Logic
